@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Teste Flatpickr</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+  <input id="data" type="text" placeholder="dd/mm/aaaa hh:mm" />
+  <script>
+    flatpickr("#data", {
+      enableTime: true,
+      dateFormat: "d/m/Y H:i",
+      time_24hr: true,
+      minuteIncrement: 30,
+      minTime: "08:00",
+      maxTime: "18:00"
+    });
+  </script>
+</body>
+</html>
